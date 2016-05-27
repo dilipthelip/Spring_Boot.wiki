@@ -1,0 +1,15 @@
+Welcome to the Spring_Boot wiki!
+
+## Step 1:
+Create a QuickStart Maven application.
+
+## Step 2:
+
+Add the below Patent element in the pom.xml.
+
+`<parent>`
+  `<groupId>org.springframework.boot</groupId>`
+  `<artifactId>spring-boot-starter-parent</artifactId>`
+  `<version>1.3.5.RELEASE</version>`
+`</parent>`  
+
