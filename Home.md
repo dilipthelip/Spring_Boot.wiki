@@ -25,14 +25,16 @@ Add the below dependency.
 
 To enable Spring Boot:
 
-**@SpringBootApplication** -> This annotation enables the spring boot.
+**@SpringBootApplication** -> This annotation enables scans the project for spring components and autowires the most of the spring libraries by enabling auto configuration. 
+
+ SpringApplication.run(App.class, args); -> This line actually fires up the Spring Boot application as the main method is run as a pure Java application.
 
 `@SpringBootApplication`  
 `public class App `  
 `{`  
     `public static void main( String[] args )`  
     `{`  
-        `System.out.println( "Hello World!" );`  
+        ` SpringApplication.run(App.class, args);`  
     `}`  
 `}`  
 
