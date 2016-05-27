@@ -13,3 +13,10 @@ Add the below Patent element in the pom.xml.
   `<version>1.3.5.RELEASE</version>`  
 `</parent>`  
 
+### For Spring MVC:
+
+Add the below dependency.
+`<dependency>`  
+	`<groupId>org.springframework.boot</groupId>`  
+	`<artifactId>spring-boot-starter-web</artifactId>`  
+`</dependency>`  
