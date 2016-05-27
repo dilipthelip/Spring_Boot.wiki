@@ -7,9 +7,9 @@ Create a QuickStart Maven application.
 
 Add the below Patent element in the pom.xml.
 
-`<parent>`
-  `<groupId>org.springframework.boot</groupId>`
-  `<artifactId>spring-boot-starter-parent</artifactId>`
-  `<version>1.3.5.RELEASE</version>`
+`<parent>`  
+  `<groupId>org.springframework.boot</groupId>`  
+  `<artifactId>spring-boot-starter-parent</artifactId>`  
+  `<version>1.3.5.RELEASE</version>`  
 `</parent>`  
 
