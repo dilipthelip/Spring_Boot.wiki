@@ -21,3 +21,18 @@ Add the below dependency.
 	`<groupId>org.springframework.boot</groupId>`  
 	`<artifactId>spring-boot-starter-web</artifactId>`  
 `</dependency>`  
+
+
+To enable Spring Boot:
+
+**@SpringBootApplication** -> This annotation enables the spring boot.
+
+`@SpringBootApplication`  
+`public class App `  
+`{`  
+    `public static void main( String[] args )`  
+    `{`  
+        `System.out.println( "Hello World!" );`  
+    `}`  
+`}`  
+
