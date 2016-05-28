@@ -38,3 +38,11 @@ To enable Spring Boot:
     `}`  
 `}`  
 
+## Spring Boot Initializers:
+
+Go to the below link and then you can configure the starter based on the requirements.
+http://start.spring.io/
+
+The below link has some sample projects that are configured and ready to use.
+
+https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples
