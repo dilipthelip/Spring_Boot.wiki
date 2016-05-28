@@ -27,7 +27,7 @@ To enable Spring Boot:
 
 **@SpringBootApplication** -> This annotation scans the project for spring components and autowires the most of the spring libraries by enabling auto configuration. 
 
- SpringApplication.run(App.class, args); -> This line actually fires up the Spring Boot application as the main method here run as a pure Java application.
+** SpringApplication.run(App.class, args);** -> This line actually fires up the Spring Boot application as the main method here run as a pure Java application.
 
 `@SpringBootApplication`  
 `public class App `  
