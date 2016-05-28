@@ -39,7 +39,7 @@ To enable Spring Boot:
 `}`  
 
 ## Spring Boot Initializers:  
-This is to generate a spring boot project based on your preferece
+This is to generate a spring boot project based on your preference.
 
 Go to the below link and then you can configure the starter based on the requirements.
 http://start.spring.io/
