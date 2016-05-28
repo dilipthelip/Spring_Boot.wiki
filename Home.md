@@ -65,5 +65,5 @@ A convenience annotation that wraps commonly used annotations with Spring boot.
 
 **4)**SpringApplication.run: Starts Spring, Creates spring context,applies annotation and sets up container.  
 
-**### Why Move to Containerless Deployments?**  
+### Why Move to Containerless Deployments?  
 
