@@ -47,3 +47,7 @@ http://start.spring.io/
 The below link has some sample projects that are configured and ready to use.
 
 https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples
+
+### How does Spring Boot work ?  
+
+![](https://drive.google.com/open?id=0B5VDgyDiegTaaWNTSmtMSl9hRU0)
