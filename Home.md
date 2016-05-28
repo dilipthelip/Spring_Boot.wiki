@@ -63,4 +63,7 @@ A convenience annotation that wraps commonly used annotations with Spring boot.
 @EnableAutoConfiguration - This is a Spring boot specific annotation.Based on the type of project it autowires all the dependencies. If it is a web(spring mvc - spring-boot-starter-web)  then it autowires all the web related spring libraries.  
 @ComponentScan - It scans for the classes that are annotated with @controllers, @Services etc,.  
 
-**4)**SpringApplication.run: Starts Spring, Creates spring context,applies annotation and sets up container.
+**4)**SpringApplication.run: Starts Spring, Creates spring context,applies annotation and sets up container.  
+
+**Why Move to Containerless Deployments?**  
+
